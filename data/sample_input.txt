@@ -1,0 +1,27 @@
+# King Arthur Family Tree — Sample Input File
+# Mirrors the examples from the Glynac coding challenge.
+
+# ── Challenge page 9 sample ───────────────────────────────────────────────────
+ADD_CHILD Flora Minerva Female
+GET_RELATIONSHIP Remus Maternal-Aunt
+GET_RELATIONSHIP Minerva Siblings
+
+# ── Sample 1: Person not in tree ─────────────────────────────────────────────
+ADD_CHILD Luna Lola Female
+GET_RELATIONSHIP Luna Maternal-Aunt
+
+# ── Sample 2: Cannot add child to a male ─────────────────────────────────────
+ADD_CHILD Ted Bella Female
+GET_RELATIONSHIP Remus Siblings
+
+# ── Sample 3: Sister-In-Law ──────────────────────────────────────────────────
+GET_RELATIONSHIP Lily Sister-In-Law
+
+# ── Additional relationship tests ────────────────────────────────────────────
+GET_RELATIONSHIP Hugo Paternal-Uncle
+GET_RELATIONSHIP Hugo Paternal-Aunt
+GET_RELATIONSHIP Draco Maternal-Uncle
+GET_RELATIONSHIP Flora Brother-In-Law
+GET_RELATIONSHIP Ronald Son
+GET_RELATIONSHIP Ronald Daughter
+GET_RELATIONSHIP Margaret Son
